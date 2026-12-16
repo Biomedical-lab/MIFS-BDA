@@ -101,6 +101,7 @@ python figures/draw_performance.py
   year      = {2026},
   organization = {SAGE Publications},
   doi       = {10.3233/FAIA260732}
+  https://ebooks.iospress.nl/volumearticle/80474
 }
 ```
 
