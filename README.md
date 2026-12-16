@@ -2,6 +2,8 @@
 
 Official repository for **"Multimodal Information Fusion Strategies for Biomedical Data Analysis"** (SoMeT 2026).
 https://ebooks.iospress.nl/volumearticle/80474
+
+
 ![Architecture](figures/Figure_1.png)
 
 ## Taxonomy
